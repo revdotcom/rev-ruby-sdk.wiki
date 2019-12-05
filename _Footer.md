@@ -1,1 +1,1 @@
-.
+Please visit rev-new.com
